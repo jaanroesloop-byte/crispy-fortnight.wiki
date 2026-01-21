@@ -32,6 +32,14 @@ An in-depth article about brothels, strip clubs, and adult nightlife in Lisbon.
 **Brothel Lisbon Guide – The Girl Next Door**  
 https://the-girl-next-door.com/blog/brothel-lisbon/
 
+## City Guides
+
+- [Lisbon Escort Guide](https://github.com/jaanroesloop-byte/crispy-fortnight/wiki/Lisbon-Escort-Guide)
+- [Porto Escort Guide](https://github.com/jaanroesloop-byte/crispy-fortnight/wiki/Porto-Escort-Guide)
+- [Madeira Escort Guide](https://github.com/jaanroesloop-byte/crispy-fortnight/wiki/Madeira-Escort-Guide)
+- [Algarve Escort Guide](https://github.com/jaanroesloop-byte/crispy-fortnight/wiki/Algarve-Escort-Guide)
+- [Brothel Lisbon Guide](https://github.com/jaanroesloop-byte/crispy-fortnight/wiki/Brothel-Lisbon-Guide)
+
 ## Notes
 
 - This repository functions as a content and SEO sandbox.  
